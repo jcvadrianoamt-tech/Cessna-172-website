@@ -1,0 +1,6 @@
+{
+  "name": "Cessna 172 Weight & Balance Simulator",
+  "description": "Professional Cessna 172 aircraft weight and balance engineering simulator with 3D pitch visualization, interactive loading stations, live CG envelope, scenario comparison, AMT learning mode, and PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
